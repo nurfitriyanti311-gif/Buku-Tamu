@@ -1,0 +1,6 @@
+{
+  "name": "Buku Tamu Digital",
+  "description": "Aplikasi buku tamu digital 3 langkah dan pemantauan survei kepuasan masyarakat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
